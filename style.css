@@ -1,0 +1,15 @@
+/* página */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  color: #ff0e0e;
+}
+
+/* Elementos */
+input, button {
+  display: block;
+  margin: 10px auto;
+  border: #c64aec;
+  padding: 10px;
+}
