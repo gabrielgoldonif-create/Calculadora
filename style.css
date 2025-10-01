@@ -2,14 +2,45 @@
 body {
   font-family: Arial, sans-serif;
   text-align: center;
-  margin-top: 50px;
-  color: #ff0e0e;
+  margin-top: 28px;
+  background: #f4f4f9;
+  
 }
 
-/* Elementos */
+/* Título principal */
+h1 {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 40px;              /* tamanho da fonte */
+  color: #ff5733;               /* cor do texto */
+  text-shadow: 2px 2px 4px #000;/* sombra atrás do texto */
+  text-transform: uppercase;    /* deixa tudo em maiúsculas */
+  letter-spacing: 3px;          /* espaço entre as letras */
+  margin-top: 30px;
+}
+
+/* Texto1 */
+h2 {
+  font-size: 16px;
+  color: #333333;
+}
+
+/* Texto1 */
+h3 {
+  font-size: 16px;
+  color: #3333333;
+}
+
+/* Texto1 */
+h4 {
+  font-size: 16px;
+  color: #3333333;
+}
+
+/* Elementos de formulário */
 input, button {
   display: block;
   margin: 10px auto;
-  border: #c64aec;
+  border: 7px solid #3d9856; /* borda corrigida */
   padding: 10px;
+  border-radius: 5px; /* opcional, deixa arredondado */
 }

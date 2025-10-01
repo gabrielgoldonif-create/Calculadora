@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <title>Jogo de Adivinhação</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jogo.js" defer></script>
+</head>
+
+<body>
+<main class="card">
+
+  <h1>JOGO DE ADIVINHAÇÃO</h1>
+  
+  <h2>O jogo sorteia um número de 1 a 100.O jogador tenta adivinhar esse número chutando valores.
+A cada tentativa, o jogo diz se o chute foi maior ou menor que o número secreto.</h2>
+
+  <h3>O jogo só acaba quando o jogador acerta ou quando gastou todas as tentativas.
+Boa sorte!</h3>
+  
+  
+  <div class="campo">
+    <input id="chute" type="number" placeholder="Digite aqui o seu palpite">
+    <button id="btnChutar">Enviar</button>
+    <button id="btnReiniciar" class="ghost" hidden>Jogar de novo</button>
+  </div>
+  
+
+  <p id="Resultado"></p>
+  <p id="mensagem" class="mensagem"></p>
+  <p id="tentativas" class="tentativas"></p>
+
+    </main>    
+  </body>
+</html>
